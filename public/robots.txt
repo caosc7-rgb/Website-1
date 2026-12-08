@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lunelle-website-cr6a.netlify.app/sitemap.xml
